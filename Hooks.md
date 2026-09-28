@@ -1,6 +1,6 @@
 Hooks are JavaScript functions that allow you to "hook into" React state and lifecycle features from functional components. They let you reuse stateful logic without writing class components.
 
-> **Note:** Hooks must **only** be called at the top level of your React functional components (never inside loops, conditions, or nested functions) to ensure that React preserves the correct state between every render.
+> **Note:** Hooks must only be called at the **top level** of your React functional components (never inside loops, conditions, or nested functions) to ensure that React preserves the correct state between every render (with the exception of the `use` hook, which can be called inside loops or conditional statements like `if`).
 
 ### Built-in Hooks
 
