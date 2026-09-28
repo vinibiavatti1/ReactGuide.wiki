@@ -38,3 +38,15 @@ createRoot(document.getElementById('root')).render(
     </StrictMode>
 );
 ```
+
+### Top-level Component (`App.jsx`)
+
+The top-level component acts as the root container of your application's UI tree, managing global layouts, routing, or top-level state providers before rendering child feature components.
+
+```jsx
+export const App = () => {
+    return (
+        <h1>Hello World!</h1>
+    );
+}
+```
