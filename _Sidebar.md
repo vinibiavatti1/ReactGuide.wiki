@@ -7,31 +7,30 @@
 - [[Portals]]
 - [[Suspense]]
 - [[Hooks]]
-  - [[Summary]]
-  - [[State]]
+  - State
     - [[useState]]
     - [[useReducer]]
-  - [[Context]]
+  - Context
     - [[useContext]]
     - [[use]]
-  - [[Effect]]
+  - Effect
     - [[useEffect]]
     - [[useLayoutEffect]]
     - [[useInsertionEffect]]
-  - [[Ref]]
+  - Ref
     - [[useRef]]
     - [[useImperativeHandle]]
-  - [[Performance]]
+  - Performance
     - [[useMemo]]
     - [[useCallback]]
-  - [[Concurrent]]
+  - Concurrent
     - [[useTransition]]
     - [[useDeferredValue]]
     - [[useOptimistic]]
-  - [[Form]]
+  - Form
     - [[useActionState]]
     - [[useFormStatus]]
-  - [[Utility]]
+  - Utility
     - [[useId]]
     - [[useSyncExternalStore]]
     - [[useDebugValue]]
