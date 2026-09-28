@@ -9,7 +9,7 @@ import { createContext, useContext } from 'react';
 export const ThemeContext = createContext('light');
 
 // Provide context
-const Parent = () => {
+export const Parent = () => {
     return (
         <ThemeContext value="dark">
             <MainContent />
@@ -18,7 +18,7 @@ const Parent = () => {
 }
 
 // Consume context
-const Child = () => {
+export const Child = () => {
     const theme = useContext(ThemeContext);
 }
 ```
