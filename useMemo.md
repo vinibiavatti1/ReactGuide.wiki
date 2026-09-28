@@ -5,11 +5,13 @@ Caches the result of a calculation between renders. It will only recompute the m
 ```jsx
 import { useMemo } from 'react';
 
-const Component = () => {
+export const MyComponent = () => {
     // Lightweight operation (performed for every render)
-    const sortedProducts1 = lightSort(products);
+    const sortedProducts = lightSort(products);
 
     // Heavy operation (performed only when dependencies change)
-    const sortedProducts2 = useMemo(() => heavySort(products), [products]);
+    const heavySortedProducts = useMemo(() => heavySort(products), [products]);
+
+    // ...
 };
 ```
