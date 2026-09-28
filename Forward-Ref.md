@@ -4,7 +4,7 @@ By default, React components do not expose their underlying DOM nodes to parent 
 import { forwardRef, useRef, useEffect } from 'react';
 
 // Child component accepting ref as a second argument
-const Input = forwardRef(({ label }, ref) => {
+export const Input = forwardRef(({ label }, ref) => {
     return (
         <>
             <label>{label}</label>
@@ -14,7 +14,7 @@ const Input = forwardRef(({ label }, ref) => {
 });
 
 // Parent component creating and passing the ref
-const Form = () => {
+export const Form = () => {
     const inputRef = useRef(null);
 
     useEffect(() => {
