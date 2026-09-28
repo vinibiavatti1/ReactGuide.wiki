@@ -1,0 +1,15 @@
+Portals provide a way to render a child component into a DOM node that exists outside the parent component's DOM hierarchy (i.e. `<div id="portal-root"></div>`). This is particularly useful for UI overlays like modals, tooltips, slide-overs, or notifications that need to break out of parent container styles (`overflow: hidden` or `z-index` stacking contexts).
+
+> **Note**: Despite being rendered into a different location in the DOM tree, portals behave like standard React children in every other way, preserving event bubbling and context access.
+
+```jsx
+import { createPortal } from 'react-dom';
+
+// The second argument defines where the JSX should be rendered in the DOM
+const Modal = ({ message }) => {
+    return createPortal(
+        <div className="modal">{message}</div>,
+        document.getElementById('portal-root')
+    );
+};
+```
