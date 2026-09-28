@@ -4,7 +4,7 @@ Provides status information about the nearest parent `<form>` submission (such a
 import { useFormStatus } from 'react';
 
 // Simple form component
-const Form = () => {
+export const Form = () => {
     return (
         <form action="...">
             <input name="..." />
@@ -14,7 +14,7 @@ const Form = () => {
 };
 
 // The child component can access form metadata from the nearest form
-const SubmitButton = () => {
+export const SubmitButton = () => {
     const { pending, data, method, action } = useFormStatus();
     
     return (
