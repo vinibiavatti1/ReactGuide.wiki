@@ -13,3 +13,18 @@ export const Modal = ({ message }) => {
     );
 };
 ```
+
+To make this work, ensure you have a dedicated target container (such as a `portal-root` div) placed right alongside your main `root` node in your `index.html` file:
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+    <body>
+        <!-- Main React root container -->
+        <div id="root"></div>
+    
+        <!-- Dedicated container for modals, tooltips, and overlays -->
+        <div id="portal-root"></div>
+    </body>
+</html>
+```
