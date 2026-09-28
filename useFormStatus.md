@@ -15,7 +15,7 @@ export const Form = () => {
 
 // The child component can access form metadata from the nearest form
 export const SubmitButton = () => {
-    const { pending, data, method, action } = useFormStatus();
+    const { pending, data, method, action } = useFormStatus(); // Return data from the parent form
     
     return (
         <button type="submit" disabled={pending}>
