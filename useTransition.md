@@ -1,9 +1,9 @@
-Allows you to mark a **state update** as a non-blocking transition. React will prioritize urgent updates (like typing or clicking) and let background renders yield to user input.
+Allows to mark a **state update** as a non-blocking transition. React will prioritize urgent updates (like typing or clicking) and let background renders yield to user input.
 
 ```jsx
 import { useState, useTransition } from 'react';
 
-const Component = () => {
+export const MyComponent = () => {
     const [tab, setTab] = useState('tab 1');
     const [isPending, startTransition] = useTransition();
 
