@@ -34,7 +34,8 @@ import { App } from './app';
 
 createRoot(document.getElementById('root')).render(
     <StrictMode>
-        <App /> <!-- Top-level component -->
+        // Top-level component
+        <App /> 
     </StrictMode>
 );
 ```
