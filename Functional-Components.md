@@ -3,9 +3,11 @@ Functional components are plain JavaScript functions that return React elements 
 On every re-render, the entire function executes top-to-bottom. React provides Hooks to attach behaviors, hold state, and control when specific logic needs to be processed across executions.
 
 ```jsx
-const Component = () => {
+const MyComponent = () => {
     return (
         <h1>Hello World!</h1>
     );
 };
+
+export default MyComponent;
 ```
