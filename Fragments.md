@@ -4,7 +4,7 @@ Fragments `<></>` allow you to group a list of children elements without adding 
 
 ```jsx
 // Child component returning multiple list items without a wrapping div
-const Items = () => {
+export const Items = () => {
     return (
         <>
             <li>Item 1</li>
@@ -15,7 +15,7 @@ const Items = () => {
 };
 
 // Parent component rendering a valid HTML list structure
-const List = () => {
+export const List = () => {
     return (
         <ul>
             <Items />
