@@ -24,7 +24,7 @@ import { useRef } from 'react';
 
 export const MyComponent = () => {
     const inputRef = useRef(null);
-    useEffect(() => { inputRef.current?.focus(); }, []); // Access element imperatively.
+    useEffect(() => { inputRef.current?.focus(); }, []); // Access element imperatively
     return (
         <input ref={inputRef} />
     )
