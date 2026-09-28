@@ -10,7 +10,7 @@ export const Component = () => {
 
     useLayoutEffect(() => {
         const width = boxRef.current?.offsetWidth;
-        // Update UI before render
+        // Update UI before render...
     }, []);
 
     // ...
