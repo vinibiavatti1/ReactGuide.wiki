@@ -10,7 +10,9 @@ const subscribe = (callback) => {
 }
 
 // Returns the current value from the store
-const getSnapshot = () => localStorage.getItem('theme') ?? 'light';
+const getSnapshot = () => {
+    return localStorage.getItem('theme') ?? 'light';
+}
 
 // Use the functions above to define an external store
 export const MyComponent = () => {
