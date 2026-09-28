@@ -18,7 +18,7 @@ The static HTML file must contain an empty element with a unique ID (typically `
         <div id="root"></div>
 
         <!-- Main JavaScript entry point bundle -->
-        <script type="module" src="/src/main.jsx"></script>
+        <script type="module" src="/src/Main.jsx"></script>
   </body>
 </html>
 ```
