@@ -1,4 +1,4 @@
-- [[Bootstrap]]
+- [[Home]]
 - [[Functional Components]]
 - [[Props]]
 - [[Fragments]]
