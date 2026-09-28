@@ -3,7 +3,7 @@ Defers updating a part of the UI. During rapid updates (e.g., typing `a` -> `ab`
 ```jsx
 import { useState, useDeferredValue } from 'react';
 
-const Component = () => {
+export const MyComponent = () => {
     const [query, setQuery] = useState('');
 
     // Lagging copy that updates in background when main thread is clear
