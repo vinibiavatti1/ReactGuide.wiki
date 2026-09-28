@@ -6,6 +6,8 @@ Caches the result of a calculation between renders. It will only recompute the m
 import { useMemo } from 'react';
 
 export const MyComponent = () => {
+    const [products, setProducts] = useState([]);
+
     // Lightweight operation (performed for every render)
     const sortedProducts = lightSort(products);
 
