@@ -6,7 +6,7 @@ In React, component-level memoization is achieved using `React.memo`, a Higher-O
 import { memo } from 'react';
 
 // Wraps the component to skip re-renders if props don't change
-const CustomCard = memo(({ title }) => {
+export const CustomCard = memo(({ title }) => {
     return (
         <div className="card">
             <h2>{title}</h2>
