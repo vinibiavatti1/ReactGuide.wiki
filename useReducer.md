@@ -17,7 +17,7 @@ function reducer(state, action) {
     }
 }
 
-const Component = () => {
+export const MyComponent = () => {
     // Initialization
     const [state, dispatch] = useReducer(reducer, { 
         count: 0, 
