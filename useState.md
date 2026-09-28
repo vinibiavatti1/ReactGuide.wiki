@@ -3,7 +3,7 @@ Declares a reactive state variable. When updated, React **re-renders** the compo
 ```jsx
 import { useState } from 'react';
 
-const Component = () => {
+export const MyComponent = () => {
     // Initialization
     const [count, setCount] = useState(0);
 
