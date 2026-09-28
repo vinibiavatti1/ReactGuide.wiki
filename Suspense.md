@@ -2,11 +2,16 @@
 
 > **Note:** Works seamlessly with `React.lazy()` for code-splitting and the `use` hook for inline promise resolution.
 
+### Lazy Components
+
+You can load components asynchronously only when they are needed, reducing the initial bundle size.
+
 ```jsx
 import { lazy, Suspense, use } from 'react';
 
-// Scenario A: Lazy load a component on demand
+// Lazy Component
 const HeavyComponent = lazy(() => import('./HeavyComponent'));
+
 const Page = () => {
     return (
         <Suspense fallback={<div>Loading...</div>}>
@@ -14,14 +19,20 @@ const Page = () => {
         </Suspense>
     );
 };
+```
 
-// Scenario B: Suspend rendering until 'dataPromise' resolves
+### Promise Resolver
+
+You can pass a promise directly into a component and use the `use` hook to suspend rendering until the data is fully available.
+
+```jsx
 const Chart = ({ dataPromise }) => {
     const data = use(dataPromise);
     return <div className="chart">{data.title}</div>;
 };
 const Container = ({ dataPromise }) => {
     return (
+        // Suspend rendering until 'dataPromise' resolves
         <Suspense fallback={<div>Loading...</div>}>
             <Chart dataPromise={dataPromise} />
         </Suspense>
