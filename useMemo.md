@@ -3,7 +3,7 @@ Caches the result of a calculation between renders. It will only recompute the m
 > **Note:** For **lightweight operations**, simply compute the value directly in the function component.
 
 ```jsx
-import { useMemo } from 'react';
+import { useState, useMemo } from 'react';
 
 export const MyComponent = () => {
     const [products, setProducts] = useState([]);
