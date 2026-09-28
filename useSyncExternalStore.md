@@ -13,7 +13,7 @@ const subscribe = (callback) => {
 const getSnapshot = () => localStorage.getItem('theme') ?? 'light';
 
 // Use the functions above to define an external store
-const Component = () => {
+export const MyComponent = () => {
     const theme = useSyncExternalStore(subscribe, getSnapshot);
 };
 ```
