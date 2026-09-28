@@ -4,7 +4,7 @@ Customizes the handle exposed as a ref to a parent component. It allows a child 
 import { forwardRef, useRef, useEffect, useImperativeHandle } from 'react';
 
 // Custom element with forwardRef
-const CustomInput = forwardRef((props, ref) => {
+export const Input = forwardRef((props, ref) => {
     const inputRef = useRef(null);
     useImperativeHandle(ref, () => ({
         customFocus: () => inputRef.current?.focus()
@@ -15,14 +15,14 @@ const CustomInput = forwardRef((props, ref) => {
 });
 
 // Only the exposed properties (customFocus) will be available on parent ref
-const Form = () => {
+export const Form = () => {
     const inputRef = useRef(null);
     useEffect(() => {
         inputRef.current?.customFocus(); // OK
-        inputRef.current?.focus(); // Error: undefined
+        // inputRef.current?.focus(); -> Error: undefined!
     }, []);
     return (
-        <CustomInput ref={inputRef} />
+        <Input ref={inputRef} /> // Can be referenced by ref
     );
 };
 ```
