@@ -7,7 +7,7 @@ import { forwardRef, useRef, useEffect, useImperativeHandle } from 'react';
 export const Input = forwardRef((props, ref) => {
     const inputRef = useRef(null);
     useImperativeHandle(ref, () => ({
-        customFocus: () => inputRef.current?.focus()
+        customFocus: () => inputRef.current?.focus() // Transform exposed properties
     }), []);
     return (
         <input ref={inputRef} />
