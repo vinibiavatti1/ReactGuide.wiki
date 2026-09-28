@@ -1,4 +1,4 @@
-`<Suspense>` lets you display a fallback UI (like a loading indicator or skeleton) while its child components are waiting for an asynchronous operation to complete (such as lazy-loading code or fetching data).
+The `<Suspense>` lets you display a fallback UI (like a loading indicator or skeleton) while its child components are waiting for an asynchronous operation to complete (such as lazy-loading code or fetching data).
 
 > **Note:** Works seamlessly with `React.lazy()` for code-splitting and the `use` hook for inline promise resolution.
 
