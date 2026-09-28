@@ -6,7 +6,7 @@ JavaScript functions starting with `use` that encapsulate and share reusable sta
 import { useState, useEffect } from 'react';
 
 // Custom hook
-const useDocumentTitle = (initialValue) => {
+export const useDocumentTitle = (initialValue) => {
     const [title, setTitle] = useState(initialValue);
 
     useEffect(() => {
@@ -17,7 +17,7 @@ const useDocumentTitle = (initialValue) => {
 };
 
 // Consumer
-const Component = () => {
+export const Component = () => {
     const [title, setTitle] = useDocumentTitle('Home');
 
     return (
