@@ -12,7 +12,7 @@ export const MyComponent = () => {
         console.log('Component rendered or updated');
     });
 
-    return (...);
+    // ...
 };
 ```
 
@@ -28,7 +28,7 @@ export const MyComponent = () => {
         fetch('/api').then(...);
     }, []);
 
-    return (...);
+    // ...
 };
 ```
 
@@ -44,7 +44,7 @@ export const MyComponent = () => {
         fetch('/api').then(...);
     }, [dep1, dep2, ...]);
 
-    return (...);
+    // ...
 };
 ```
 
@@ -61,7 +61,7 @@ export const MyComponent = () => {
         return () => socket.close();
     }, []);
 
-    return (...);
+    // ...
 };
 ```
 
