@@ -6,7 +6,7 @@ Portals provide a way to render a child component into a DOM node that exists ou
 import { createPortal } from 'react-dom';
 
 // The second argument defines where the JSX should be rendered in the DOM
-const Modal = ({ message }) => {
+export const Modal = ({ message }) => {
     return createPortal(
         <div className="modal">{message}</div>,
         document.getElementById('portal-root')
