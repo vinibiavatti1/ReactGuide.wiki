@@ -3,7 +3,7 @@ Adds a custom label to custom Hooks in React Developer Tools to simplify debuggi
 ```jsx
 import { useState, useDebugValue } from 'react';
 
-const useAuth = () => {
+export const useAuth = () => {
     const [isAuthenticated, setAuthenticated] = useState(false);
 
     // Displays formatted label next to useAuth in React DevTools
