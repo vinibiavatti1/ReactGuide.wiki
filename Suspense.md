@@ -26,16 +26,16 @@ export const Page = () => {
 You can pass a promise directly into a component and use the `use` hook to suspend rendering until the data is fully available.
 
 ```jsx
-export const Chart = ({ dataPromise }) => {
-    const data = use(dataPromise);
-    return <div className="chart">{data.title}</div>;
+export const List = ({ itemsPromise }) => {
+    const items = use(itemsPromise);
+    return <ul>{items}</ul>;
 };
 
-export const Container = ({ dataPromise }) => {
+export const Container = ({ itemsPromise }) => {
     return (
-        // Suspend rendering until 'dataPromise' resolves
+        // Suspend rendering until 'itemsPromise' resolves
         <Suspense fallback={<div>Loading...</div>}>
-            <Chart dataPromise={dataPromise} />
+            <List itemsPromise={itemsPromise} />
         </Suspense>
     );
 };
