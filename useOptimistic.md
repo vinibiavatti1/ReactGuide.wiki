@@ -3,7 +3,7 @@ Allows you to optimistically update the UI while an async action is in progress.
 ```jsx
 import { useState, useOptimistic } from 'react';
 
-const Component = () => {
+export const MyComponent = () => {
     const [messages, setMessages] = useState([]);
 
     // Intermediate state updated before server responds
