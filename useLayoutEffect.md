@@ -5,12 +5,14 @@ A version of `useEffect` that fires synchronously **before the browser repaints 
 ```jsx
 import { useRef, useLayoutEffect } from 'react';
 
-const Component = () => {
+export const Component = () => {
     const boxRef = useRef(null);
 
     useLayoutEffect(() => {
         const width = boxRef.current?.offsetWidth;
         // ...
     }, []);
+
+    // ...
 };
 ```
