@@ -30,7 +30,7 @@ The entry file uses the `createRoot` API from `react-dom/client` to mount the ma
 ```jsx
 import { createRoot } from 'react-dom/client';
 import { StrictMode } from 'react';
-import { App } from './app';
+import { App } from './App.jsx';
 
 createRoot(document.getElementById('root')).render(
     <StrictMode>
