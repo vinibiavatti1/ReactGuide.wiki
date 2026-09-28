@@ -11,7 +11,7 @@ const action = async (previousState, formData) => {
     return 'Saved successfully!';
 };
 
-const Component = () => {
+export const MyComponent = () => {
     const [message, formAction, isPending] = useActionState(action, '');
 
     return (
