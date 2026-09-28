@@ -12,7 +12,7 @@ import { lazy, Suspense, use } from 'react';
 // Lazy Component
 const HeavyComponent = lazy(() => import('./HeavyComponent'));
 
-const Page = () => {
+export const Page = () => {
     return (
         <Suspense fallback={<div>Loading...</div>}>
             <HeavyComponent />
@@ -26,11 +26,12 @@ const Page = () => {
 You can pass a promise directly into a component and use the `use` hook to suspend rendering until the data is fully available.
 
 ```jsx
-const Chart = ({ dataPromise }) => {
+export const Chart = ({ dataPromise }) => {
     const data = use(dataPromise);
     return <div className="chart">{data.title}</div>;
 };
-const Container = ({ dataPromise }) => {
+
+export const Container = ({ dataPromise }) => {
     return (
         // Suspend rendering until 'dataPromise' resolves
         <Suspense fallback={<div>Loading...</div>}>
