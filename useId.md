@@ -4,7 +4,7 @@ Generates unique IDs that are stable across server and client renders. It avoids
 import { useId } from 'react';
 
 // The generated ID is always deterministic and safe
-const Component = () => {
+export const MyComponent = () => {
     const id = useId();
 
     return (
