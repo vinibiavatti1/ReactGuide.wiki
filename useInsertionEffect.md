@@ -6,7 +6,9 @@ import { useInsertionEffect } from 'react';
 const Component = () => {
     useInsertionEffect(() => {
         const style = document.createElement('style');
-        // ...
+        // Set/Update CSS before render...
     }, []);
+
+    // ...
 };
 ```
