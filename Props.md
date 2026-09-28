@@ -8,16 +8,16 @@ Values passed top-down (**parent to child**) for the child to render or consume.
 
 ```jsx
 // Child component receiving data props
-const Title = ({ content }) => {
+export const Header = ({ content }) => {
     return (
         <h1>{content}</h1>
     );
 };
 
 // Parent passing data props
-const Page = () => {
+export const Page = () => {
     return (
-        <Title content="Newsletter" />
+        <Header content="Newsletter" />
     );
 };
 ```
@@ -28,19 +28,19 @@ A built-in prop (`children`) automatically provided by React to pass JSX element
 
 ```jsx
 // Child component wrapping nested content
-const Section = ({ children }) => {
+export const Card = ({ children }) => {
     return (
-        <section>{children}</section>
+        <div className="card">{children}</div>
     );
 };
 
 // Parent passing nested elements via children
-const Page = () => {
+export const Page = () => {
     return (
-        <Section>
+        <Card>
             <h1>Newsletter</h1>
             <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-        </Section>
+        </Card>
     );
 };
 ```
@@ -51,14 +51,14 @@ Functions passed down to a child component, allowing it to communicate back to t
 
 ```jsx
 // Child component triggering the callback
-const Button = ({ onClick }) => {
+export const Button = ({ onClick }) => {
     return (
         <button onClick={onClick}>Click!</button>
     );
 };
 
 // Parent component passing the event handler function
-const Page = () => {
+export const Panel = () => {
     const handleClick = (e) => {
         console.log(e.target.innerHTML); // Output: Click!
     };
