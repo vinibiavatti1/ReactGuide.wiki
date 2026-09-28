@@ -19,12 +19,19 @@ To make this work, ensure you have a dedicated target container (such as a `port
 ```html
 <!DOCTYPE html>
 <html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>React Handbook</title>
+    </head>
     <body>
         <!-- Main React root container -->
         <div id="root"></div>
     
         <!-- Dedicated container for modals, tooltips, and overlays -->
         <div id="portal-root"></div>
-    </body>
+
+        <!-- Main JavaScript entry point bundle -->
+        <script type="module" src="/src/Main.jsx"></script>
+  </body>
 </html>
 ```
